@@ -1,0 +1,11 @@
+#!/usr/bin/env python3
+"""
+Batch Download Example
+Save this file as urls.txt with one URL per line, then run:
+    python examples.py urls.txt
+"""
+
+# Example URLs (uncomment to use):
+# https://www.facebook.com/watch/?v=123456789
+# https://www.facebook.com/reel/987654321
+# https://www.facebook.com/watch/?v=456789123
